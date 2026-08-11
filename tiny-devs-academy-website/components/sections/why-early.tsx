@@ -32,7 +32,11 @@ const reasons = [
 
 export function WhyEarlySection() {
   return (
-    <section className="relative z-10 px-6 py-24 md:py-32">
+    <section className="relative z-10 overflow-hidden px-6 py-24 md:py-32">
+      <div
+        className="pointer-events-none absolute -right-32 top-1/4 h-72 w-72 rounded-full bg-primary/5 blur-3xl"
+        aria-hidden="true"
+      />
       <div className="mx-auto max-w-7xl">
         <FadeUp className="mx-auto mb-16 max-w-3xl text-center">
           <span className="mb-4 inline-block rounded-full border border-primary/20 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
@@ -52,8 +56,8 @@ export function WhyEarlySection() {
           {reasons.map((reason, index) => (
             <StaggerItem key={reason.title}>
               <div className="group flex gap-5 rounded-2xl border border-border/50 bg-card p-6 transition-all duration-300 hover:scale-[1.03] hover:border-primary/30 green-glow-hover">
-                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary/20">
-                  <reason.icon className="h-7 w-7" />
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary transition-all duration-300 group-hover:scale-110 group-hover:bg-primary/20">
+                  <reason.icon className="h-7 w-7 transition-transform duration-300 group-hover:rotate-6" />
                 </div>
                 <div>
                   <div className="mb-1 flex items-center gap-3">

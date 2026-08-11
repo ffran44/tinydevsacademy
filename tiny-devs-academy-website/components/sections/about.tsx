@@ -32,7 +32,11 @@ const features = [
 
 export function AboutSection() {
   return (
-    <section id="nosotros" className="relative z-10 px-6 py-24 md:py-32">
+    <section id="nosotros" className="relative z-10 overflow-hidden px-6 py-24 md:py-32">
+      <div
+        className="pointer-events-none absolute -left-32 top-1/3 h-72 w-72 rounded-full bg-primary/5 blur-3xl"
+        aria-hidden="true"
+      />
       <div className="mx-auto max-w-7xl">
         <FadeUp className="mx-auto mb-16 max-w-3xl text-center">
           <span className="mb-4 inline-block rounded-full border border-primary/20 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
@@ -52,8 +56,8 @@ export function AboutSection() {
           {features.map((feature) => (
             <StaggerItem key={feature.title}>
               <div className="group h-full rounded-2xl border border-border/50 bg-card p-6 transition-all duration-300 hover:scale-[1.03] hover:border-primary/30 green-glow-hover">
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary/20">
-                  <feature.icon className="h-6 w-6" />
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary transition-all duration-300 group-hover:scale-110 group-hover:bg-primary/20">
+                  <feature.icon className="h-6 w-6 transition-transform duration-300 group-hover:rotate-6" />
                 </div>
                 <h3 className="mb-2 text-lg font-semibold text-card-foreground">
                   {feature.title}

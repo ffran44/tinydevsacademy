@@ -1,4 +1,6 @@
 import { ParticleBackground } from "@/components/particle-background"
+import { ScrollProgress } from "@/components/scroll-progress"
+import { BackToTop } from "@/components/back-to-top"
 import { Navbar } from "@/components/sections/navbar"
 import { HeroSection } from "@/components/sections/hero"
 import { AboutSection } from "@/components/sections/about"
@@ -11,6 +13,7 @@ import { Footer } from "@/components/sections/footer"
 export default function Home() {
   return (
     <>
+      <ScrollProgress />
       <ParticleBackground />
       <Navbar />
       <main>
@@ -22,6 +25,7 @@ export default function Home() {
         <CTASection />
       </main>
       <Footer />
+      <BackToTop />
     </>
   )
 }

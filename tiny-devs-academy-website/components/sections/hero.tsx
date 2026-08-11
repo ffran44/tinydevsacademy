@@ -1,28 +1,55 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { ArrowDown, BookOpen } from "lucide-react"
+import { ArrowDown, BookOpen, Braces, Code2, Sparkles } from "lucide-react"
 import { WhaleLogoIcon } from "@/components/whale-logo"
 
 export function HeroSection() {
   return (
-    <section className="relative flex min-h-screen items-center justify-center overflow-hidden px-6">
+    <section id="inicio" className="relative flex min-h-screen items-center justify-center overflow-hidden px-6">
       {/* Gradient overlay */}
       <div
         className="animate-gradient pointer-events-none absolute inset-0 bg-gradient-to-br from-background via-background to-[rgba(76,186,89,0.08)]"
         aria-hidden="true"
       />
 
+      {/* Floating decorative icons */}
+      <Code2
+        className="animate-float pointer-events-none absolute left-[12%] top-[22%] hidden h-8 w-8 text-primary/20 sm:block"
+        style={{ animationDelay: "0s" }}
+        aria-hidden="true"
+      />
+      <Braces
+        className="animate-float pointer-events-none absolute right-[15%] top-[30%] hidden h-10 w-10 text-primary/15 sm:block"
+        style={{ animationDelay: "1.5s" }}
+        aria-hidden="true"
+      />
+      <Sparkles
+        className="animate-float pointer-events-none absolute bottom-[24%] left-[18%] hidden h-6 w-6 text-primary/20 sm:block"
+        style={{ animationDelay: "3s" }}
+        aria-hidden="true"
+      />
+      <Sparkles
+        className="animate-float pointer-events-none absolute bottom-[30%] right-[12%] hidden h-5 w-5 text-primary/15 sm:block"
+        style={{ animationDelay: "2s" }}
+        aria-hidden="true"
+      />
+
       <div className="relative z-10 mx-auto flex max-w-5xl flex-col items-center text-center">
         {/* Whale logo animated */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.5, rotate: -10 }}
-          animate={{ opacity: 1, scale: 1, rotate: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="mb-8"
-        >
-          <WhaleLogoIcon className="h-24 w-24 drop-shadow-[0_0_30px_rgba(76,186,89,0.3)] md:h-32 md:w-32" />
-        </motion.div>
+        <div className="animate-float relative mb-8">
+          <div
+            className="animate-pulse-glow pointer-events-none absolute inset-0 -z-10 rounded-full bg-primary/40 blur-2xl"
+            aria-hidden="true"
+          />
+          <motion.div
+            initial={{ opacity: 0, scale: 0.5, rotate: -10 }}
+            animate={{ opacity: 1, scale: 1, rotate: 0 }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+          >
+            <WhaleLogoIcon className="h-24 w-24 drop-shadow-[0_0_30px_rgba(76,186,89,0.3)] md:h-32 md:w-32" />
+          </motion.div>
+        </div>
 
         {/* Badge */}
         <motion.div

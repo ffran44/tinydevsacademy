@@ -69,11 +69,9 @@ export function Footer() {
           {/* Bottom */}
           <div className="mt-10 flex flex-col items-center gap-4 border-t border-border/50 pt-8 md:flex-row md:justify-between">
             <p className="text-xs text-muted-foreground">
-              {"2026 TinyDevs Academy. Todos los derechos reservados."}
+              {`${new Date().getFullYear()} TinyDevs Academy. Todos los derechos reservados.`}
             </p>
-            <p className="text-xs text-muted-foreground">
-              {"Educación tecnológica para las nuevas generaciones."}
-            </p>
+            <p className="text-xs font-medium text-primary/70">{"La tecnología no tiene edad."}</p>
           </div>
         </FadeUp>
       </div>

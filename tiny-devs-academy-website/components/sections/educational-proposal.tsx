@@ -98,9 +98,9 @@ function LevelCard({ data }: { data: LevelData }) {
       {/* Topics */}
       <ul className="mb-6 flex flex-col gap-3">
         {data.topics.map((topic) => (
-          <li key={topic.text} className="flex items-start gap-3">
+          <li key={topic.text} className="group/topic flex items-start gap-3">
             <div
-              className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${data.bgColor}`}
+              className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg transition-transform duration-300 group-hover/topic:scale-110 ${data.bgColor}`}
             >
               <topic.icon className={`h-4 w-4 ${data.color}`} />
             </div>
@@ -129,7 +129,11 @@ function LevelCard({ data }: { data: LevelData }) {
 
 export function EducationalProposal() {
   return (
-    <section id="propuesta-educativa" className="relative z-10 px-6 py-24 md:py-32">
+    <section id="propuesta-educativa" className="relative z-10 overflow-hidden px-6 py-24 md:py-32">
+      <div
+        className="pointer-events-none absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-primary/5 blur-3xl"
+        aria-hidden="true"
+      />
       <div className="mx-auto max-w-7xl">
         <FadeUp className="mx-auto mb-16 max-w-3xl text-center">
           <span className="mb-4 inline-block rounded-full border border-primary/20 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
@@ -143,6 +147,23 @@ export function EducationalProposal() {
               "Nuestro programa está diseñado en tres niveles progresivos, adaptados a la edad y experiencia de cada alumno. Cada nivel incluye un proyecto final integrador."
             }
           </p>
+        </FadeUp>
+
+        {/* Age progression path */}
+        <FadeUp delay={0.15} className="mb-12 hidden items-center justify-center gap-3 lg:flex">
+          {levels.map((level, index) => (
+            <div key={level.level} className="flex items-center gap-3">
+              <div className="flex flex-col items-center gap-2">
+                <span
+                  className={`flex h-3 w-3 rounded-full ${level.bgColor.replace("/10", "")} ring-4 ${level.bgColor}`}
+                />
+                <span className="text-xs font-medium text-muted-foreground">{level.ages}</span>
+              </div>
+              {index < levels.length - 1 && (
+                <div className="h-px w-20 bg-gradient-to-r from-border via-primary/40 to-border xl:w-28" />
+              )}
+            </div>
+          ))}
         </FadeUp>
 
         <StaggerContainer className="grid gap-8 lg:grid-cols-3">

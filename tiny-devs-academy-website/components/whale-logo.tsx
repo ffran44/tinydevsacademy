@@ -68,7 +68,7 @@ export function WhaleLogoIcon({ className }: { className?: string }) {
 export function WhaleLogoFull({ className }: { className?: string }) {
   return (
     <div className={`flex items-center gap-2 ${className ?? ""}`}>
-      <WhaleLogoIcon className="h-10 w-10" />
+      <WhaleLogoIcon className="h-10 w-10 transition-transform duration-300 group-hover:rotate-6 group-hover:scale-110" />
       <span className="text-xl font-bold tracking-tight text-foreground">
         Tiny<span className="text-primary">Devs</span>
       </span>
