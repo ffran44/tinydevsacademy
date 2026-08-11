@@ -32,7 +32,7 @@ const features = [
 
 export function AboutSection() {
   return (
-    <section id="nosotros" className="relative z-10 overflow-hidden px-6 py-24 md:py-32">
+    <section id="nosotros" className="relative z-10 scroll-mt-24 overflow-hidden px-6 py-24 md:py-32">
       <div
         className="pointer-events-none absolute -left-32 top-1/3 h-72 w-72 rounded-full bg-primary/5 blur-3xl"
         aria-hidden="true"

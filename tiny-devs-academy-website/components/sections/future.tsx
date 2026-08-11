@@ -26,7 +26,11 @@ const futurePrograms = [
 
 export function FutureSection() {
   return (
-    <section id="futuro" className="relative z-10 px-6 py-24 md:py-32">
+    <section id="futuro" className="relative z-10 scroll-mt-24 overflow-hidden px-6 py-24 md:py-32">
+      <div
+        className="pointer-events-none absolute -right-32 top-1/2 h-72 w-72 -translate-y-1/2 rounded-full bg-primary/5 blur-3xl"
+        aria-hidden="true"
+      />
       <div className="mx-auto max-w-7xl">
         <FadeUp className="mx-auto mb-16 max-w-3xl text-center">
           <span className="mb-4 inline-block rounded-full border border-primary/20 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">

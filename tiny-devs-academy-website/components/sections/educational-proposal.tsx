@@ -129,7 +129,7 @@ function LevelCard({ data }: { data: LevelData }) {
 
 export function EducationalProposal() {
   return (
-    <section id="propuesta-educativa" className="relative z-10 overflow-hidden px-6 py-24 md:py-32">
+    <section id="propuesta-educativa" className="relative z-10 scroll-mt-24 overflow-hidden px-6 py-24 md:py-32">
       <div
         className="pointer-events-none absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-primary/5 blur-3xl"
         aria-hidden="true"

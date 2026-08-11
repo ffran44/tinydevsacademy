@@ -5,7 +5,7 @@ import { FadeUp } from "@/components/animations"
 
 export function CTASection() {
   return (
-    <section id="contacto" className="relative z-10 px-6 py-24 md:py-32">
+    <section id="contacto" className="relative z-10 scroll-mt-24 px-6 py-24 md:py-32">
       <div className="mx-auto max-w-7xl">
         <FadeUp>
           <div className="relative overflow-hidden rounded-3xl border border-primary/20 bg-gradient-to-br from-primary/15 via-primary/5 to-background p-10 md:p-16">
